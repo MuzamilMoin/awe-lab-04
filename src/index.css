@@ -1,0 +1,8 @@
+body { margin: 0; background: #f4f7fb; font-family: Arial, sans-serif; color: #222; }
+.App { max-width: 720px; margin: 0 auto; padding: 16px; }
+section { background: #fff; border-radius: 8px; padding: 8px 18px 16px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+h1 { color: #12355b; }
+h2 { font-size: 18px; color: #12355b; }
+button { padding: 8px 14px; border: 0; border-radius: 4px; background: #12355b; color: #fff; cursor: pointer; }
+button:disabled { background: #a9b4c0; cursor: default; }
+input { padding: 9px; border: 1px solid #aab8c8; border-radius: 4px; font: inherit; }

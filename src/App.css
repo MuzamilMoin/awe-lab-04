@@ -1,0 +1,6 @@
+.page { min-height: 100vh; }
+.card { margin-top: 14px; }
+.page.dark { background: #14202e; color: #e8eef5; }
+.page.dark h1, .page.dark h2 { color: #9cc7f2; }
+.page.dark .card { background: #203146; }
+.page.dark button { background: #9cc7f2; color: #14202e; }
